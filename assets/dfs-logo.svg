@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Design Factory Shenzhen</title>
+  <desc id="desc">A layered diagonal DF symbol in black and blue beside the Design Factory Shenzhen wordmark.</desc>
+  <g transform="translate(0 0)">
+    <!-- Top ribbon: broad D-like outer sweep and its exposed right-hand side. -->
+    <path fill="#101010" d="M205 322 692 201v102L235 414 137 569V414z"/>
+    <path fill="#36383d" d="m692 201 0 103-45 43V247z"/>
+
+    <!-- Middle ribbon: blue crossbar, with a lighter folded side plane. -->
+    <path fill="#1748e8" d="m235 456 412-109 45-43v126L235 569l-99 69V516z"/>
+    <path fill="#3970f4" d="m692 304 0 126-45 43V347z"/>
+    <path fill="#0b36bf" d="m136 516 99-27v80l-99 69z"/>
+
+    <!-- Lower ribbon and vertical stem complete the F reading. -->
+    <path fill="#101010" d="m235 600 412-109 45-44v126L173 692v72l-37 22V638z"/>
+    <path fill="#36383d" d="m692 447 0 126-45 43V491z"/>
+    <path fill="#36383d" d="m173 692 62-16v80l-62 8z"/>
+
+    <!-- Small inside planes join the bands into one folded, architectural mark. -->
+    <path fill="#202126" d="m137 414 31 9v72l-31 21z"/>
+    <path fill="#202126" d="m173 652 62-16v40l-62 16z"/>
+  </g>
+
+  <g fill="#111" font-family="Arial, Helvetica, sans-serif">
+    <text x="748" y="383" font-size="182" font-weight="800" letter-spacing="-9">Design</text>
+    <text x="748" y="575" font-size="182" font-weight="800" letter-spacing="-9">Factory</text>
+    <text x="748" y="700" font-size="72" font-weight="700" letter-spacing="25">SHENZHEN</text>
+  </g>
+</svg>

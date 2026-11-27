@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 650" role="img" aria-labelledby="title desc">
+  <title id="title">Design Factory Shenzhen — aligned stacked mark</title>
+  <desc id="desc">Four evenly aligned diagonal bands with consistent side faces, three black and one blue, beside the Design Factory Shenzhen wordmark.</desc>
+
+  <!-- The mark uses a shared 14-degree rise and the same depth on every band. -->
+  <g aria-label="Aligned diagonal DF bands">
+    <!-- Rear side planes: identical depth and parallel edges. -->
+    <path fill="#34363b" d="M495 40 535 15V135L495 158Z"/>
+    <path fill="#34363b" d="M495 165 535 140V260L495 283Z"/>
+    <path fill="#34363b" d="M495 290 535 265V385L495 408Z"/>
+    <path fill="#34363b" d="M495 415 535 390V510L495 533Z"/>
+
+    <!-- Front ribbon faces: equal length, thickness and slope. -->
+    <path fill="#080808" d="M70 132 495 27V132L70 237Z"/>
+    <path fill="#1748e8" d="M70 257 495 152V257L70 362Z"/>
+    <path fill="#080808" d="M70 382 495 277V382L70 487Z"/>
+    <path fill="#080808" d="M70 507 495 402V507L70 612Z"/>
+
+    <!-- Left end faces repeat the same width and vertical alignment. -->
+    <path fill="#24262a" d="M70 132 108 123V228L70 237Z"/>
+    <path fill="#3970f4" d="M70 257 108 248V353L70 362Z"/>
+    <path fill="#24262a" d="M70 382 108 373V478L70 487Z"/>
+    <path fill="#24262a" d="M70 507 108 498V603L70 612Z"/>
+  </g>
+
+  <g fill="#080808" font-family="Archivo, Arial, Helvetica, sans-serif">
+    <text x="590" y="178" font-size="166" font-weight="800" letter-spacing="-7">Design</text>
+    <text x="590" y="358" font-size="166" font-weight="800" letter-spacing="-7">Factory</text>
+    <text x="590" y="486" font-size="68" font-weight="700" letter-spacing="23">SHENZHEN</text>
+  </g>
+</svg>

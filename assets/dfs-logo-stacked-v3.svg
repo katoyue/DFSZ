@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="130 480 1380 650" role="img" aria-labelledby="title desc">
+  <title id="title">Design Factory Shenzhen — stacked diagonal mark</title>
+  <desc id="desc">Four upward-slanting bands, three black and one blue, beside a three-line Design Factory Shenzhen wordmark.</desc>
+
+  <g aria-label="Four slanted bands">
+    <path fill="#080808" d="M207 621 698 510 634 610 169 726Z"/>
+    <path fill="#123fe8" d="M242 750 698 634 635 735 169 854Z"/>
+    <path fill="#080808" d="M242 877 698 759 635 859 169 981Z"/>
+    <path fill="#080808" d="M242 1005 698 887 634 989 177 1079Z"/>
+  </g>
+
+  <g fill="#080808" font-family="Archivo, Arial, Helvetica, sans-serif">
+    <text x="744" y="684" font-size="166" font-weight="800" letter-spacing="-7">Design</text>
+    <text x="744" y="864" font-size="166" font-weight="800" letter-spacing="-7">Factory</text>
+    <text x="744" y="992" font-size="68" font-weight="700" letter-spacing="23">SHENZHEN</text>
+  </g>
+</svg>

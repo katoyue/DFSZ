@@ -13,7 +13,23 @@ const breadcrumb=(name)=>`<div class="breadcrumb"><a href="./">Home 首页</a><s
 const heading=(en,cn,descCn,descEn)=>`<header class="page-heading"><h1>${en}<span>${cn}</span></h1><p>${bi(descCn,descEn)}</p></header>`;
 const sectionHead=(en,cn,href,labelEn='View all',labelCn='查看全部')=>`<div class="section-head"><h2>${en}<span>${cn}</span></h2>${href?textLink(href,labelEn,labelCn):''}</div>`;
 const story=(image,alt,category,title,description,href,external)=>`<a class="story" href="${href}"${external?' target="_blank" rel="noopener noreferrer"':''}><div class="media">${image?photo(image,alt):placeholder(alt)}</div>${category?`<div class="story-meta">${category}</div>`:""}<div class="story-title"><h3>${title}</h3>${icon()}</div>${description?`<p>${description}</p>`:''}</a>`;
-document.querySelector('#site-header').innerHTML=`<header class="wrap"><div class="masthead"><a class="brand" href="./" aria-label="Design Factory Shenzhen home / 首页"><img class="brand-logo" src="./assets/logo2.png" alt=""><span class="brand-name"><span>Design</span><span>Factory</span><span class="brand-city">SHENZHEN</span></span></a><div class="institution"><a href="https://designschool.sustech.edu.cn/cn" target="_blank" rel="noopener noreferrer">南方科技大学创新创意设计学院</a><br>SUSTech School of Design</div><button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu 菜单 ${icon('menu')}</button></div><nav class="nav" id="primary-nav" aria-label="Primary navigation / 主导航">${links.map(([id,en,cn])=>`<a href="${routeFor(id)}" ${active===id?'aria-current="page"':''}><span class="en">${en}</span><span class="cn">${cn}</span></a>`).join('')}</nav></header>`;
+document.querySelector('#site-header').innerHTML=`<header class="wrap"><div class="masthead"><div class="brand"><button class="brand-logo-toggle" type="button" aria-label="当前 Logo 2，点击切换为 Logo 3" title="点击 Logo 切换方案"><img class="brand-logo" src="./assets/logo2.png" alt=""></button><a class="brand-name" href="./" aria-label="Design Factory Shenzhen home / 首页"><span>Design</span><span>Factory</span><span class="brand-city">SHENZHEN</span></a></div><div class="institution"><a href="https://designschool.sustech.edu.cn/cn" target="_blank" rel="noopener noreferrer">南方科技大学创新创意设计学院</a><br>SUSTech School of Design</div><button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu 菜单 ${icon('menu')}</button></div><nav class="nav" id="primary-nav" aria-label="Primary navigation / 主导航">${links.map(([id,en,cn])=>`<a href="${routeFor(id)}" ${active===id?'aria-current="page"':''}><span class="en">${en}</span><span class="cn">${cn}</span></a>`).join('')}</nav></header>`;
+// Switch the existing logo in place; keep the masthead footprint unchanged.
+const logoToggle=document.querySelector('.brand-logo-toggle');
+const logoImage=logoToggle.querySelector('.brand-logo');
+let logoVariant=2;
+try{const saved=Number(localStorage.getItem('dfsz-logo-variant'));if([1,2,3,4].includes(saved))logoVariant=saved}catch{}
+function showLogo(){
+ logoImage.src=`./assets/logo${logoVariant}.png`;
+ logoToggle.setAttribute('aria-label',`当前 Logo ${logoVariant}，点击切换为 Logo ${logoVariant%4+1}`);
+ logoToggle.title=`Logo ${logoVariant} / 4 · 点击切换方案`;
+}
+showLogo();
+logoToggle.addEventListener('click',()=>{
+ logoVariant=logoVariant%4+1;
+ showLogo();
+ try{localStorage.setItem('dfsz-logo-variant',String(logoVariant))}catch{}
+});
 document.querySelector('#site-footer').innerHTML=`<footer class="footer wrap"><div class="footer-top"><div><a class="footer-title" href="./">Design Factory<br>Shenzhen.</a><p class="footer-host">Hosted by SUSTech School of Design<br>由南方科技大学创新创意设计学院发起<br>Design + Technology · Design for Good<br>设计 + 科技 · 设计向善</p></div><div class="footer-links"><a href="./#contact">Contact / 联系我们 ${icon()}</a><a href="https://designschool.sustech.edu.cn/cn" target="_blank" rel="noopener noreferrer">School of Design / 设计学院 ${icon('external')}</a><a href="https://sustechsdworkshop.com/" target="_blank" rel="noopener noreferrer">Workshop / 学院工坊 ${icon('external')}</a></div></div><div class="footer-bottom"><span>© ${new Date().getFullYear()} Design Factory Shenzhen</span><span>Shenzhen, China / 中国深圳</span></div></footer>`;
 document.querySelector('.menu-toggle').addEventListener('click',e=>{const button=e.currentTarget;const open=button.getAttribute('aria-expanded')!=='true';button.setAttribute('aria-expanded',String(open));document.querySelector('.nav').classList.toggle('open',open)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelector('.nav').classList.remove('open');document.querySelector('.menu-toggle').setAttribute('aria-expanded','false')}});

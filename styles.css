@@ -76,3 +76,7 @@
 /* Keep Zhao Yue’s portrait at a bust scale matching the other members. */
 .member-portrait{display:block;width:150px;height:150px;border-radius:50%;overflow:hidden;background:#fff}.member-portrait img{object-fit:contain;object-position:center;transform:scale(1.2);border-radius:0}
 @media(max-width:700px){.member-portrait{width:min(150px,100%);height:auto;aspect-ratio:1}}
+
+/* The existing logo is the switch control; reserve its original Logo 2 footprint. */
+.brand-logo-toggle{display:block;flex:none;width:calc(70px * 953 / 278);height:70px;padding:0;border:0;border-radius:0;background:transparent;line-height:0}
+.brand-logo-toggle .brand-logo{width:100%;height:100%;object-fit:contain;object-position:left center}

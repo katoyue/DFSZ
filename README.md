@@ -23,3 +23,7 @@ Run `npm run preview`, then open http://localhost:4173/. No dependencies or buil
 - `index.html`, `space.html`, `activities.html`, `collaboration.html`: public pages.
 
 The site is entirely static. Feedback submission, online copy editing, authentication and database code are not included. Activity cards open the original external articles. Asset provenance is recorded in `assets/activity-cover-sources.json`; portrait and School imagery retain their original attribution and ownership.
+
+## Logo variants
+
+Click the header logo itself (or focus it and press Enter/Space) to cycle through `assets/logo1.png` to `assets/logo4.png`. The original Logo 2 remains the default. Selection is remembered in the current browser across pages and reloads. The logo keeps its existing header footprint; no extra visible controls are added. The adjacent site name still links home.
